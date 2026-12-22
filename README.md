@@ -12,7 +12,7 @@ The full rules are in the **Streak Timer > About** menu inside Anki and in [`con
 
 ## Install
 
-Download `streak_timer.ankiaddon` from the latest release and open it, or copy `__init__.py`, `manifest.json`, `config.json` and `config.md` into a folder named `streak_timer` inside your Anki `addons21` folder. Restart Anki.
+Copy `__init__.py`, `manifest.json`, `config.json` and `config.md` into a folder named `streak_timer` inside your Anki `addons21` folder. Restart Anki.
 
 Requires Anki 23.10 or newer (`min_point_version` 231000).
 
