@@ -1,0 +1,15 @@
+{
+    "answer_timeout_ms": 40000,
+    "answer_warning_ms": 5000,
+    "bar_position": "inline",
+    "bar_width_percent": 55,
+    "flash_percent": 15,
+    "min_question_threshold_ms": 6000,
+    "question_threshold_ms": 20000,
+    "session_break_minutes": 10,
+    "show_on_answer": false,
+    "skip_cards_with_audio": false,
+    "timer_reach_floor_cards": 40,
+    "visual_timer_enabled": true,
+    "warning_percent": 30
+}
